@@ -30,4 +30,18 @@ A pasta [`mesa-quant`](aula-1/mesa-quant) é a mesa pronta: o arquivo de regras 
 
 As três respostas devem trazer o mesmo número, o mesmo período, a fonte e o arquivo da conta. Se uma resposta sair diferente, ou se o agente parar, leia o motivo e melhore a regra em `CLAUDE.md`.
 
+## Aula 2: dados limpos
+
+Vídeo: https://youtu.be/BBgIwxlJ_uw
+
+A pasta [`mesa-quant`](aula-2/mesa-quant) é a mesa da aula 1 com a parte "Três preços" no [`CLAUDE.md`](aula-2/mesa-quant/CLAUDE.md) e o comando [`/ficha`](aula-2/mesa-quant/.claude/commands/ficha.md).
+
+1. Copie a pasta `mesa-quant` para o seu computador. Se você já tem a mesa da aula 1, troque o `CLAUDE.md` e copie o `ficha.md`.
+2. Dentro dela, crie um arquivo `.env` com `BRAPI_API_KEY=sua-chave`.
+3. Abra o agente na pasta e digite `/ficha MGLU3`. Ele escreve `fichas/MGLU3.md`.
+4. Leia a ficha. As duas contas fecham em todos os pregões? Cada salto de mais de 20% tem um evento?
+5. Digite `/ficha ITUB4`. A conta não fecha antes de 04/10/2021. Leia o que o agente escreveu sobre esse dia.
+
+O passo a passo completo está em [`aula-2`](aula-2).
+
 Este material mostra um método e testes históricos. Não é recomendação de investimento.
